@@ -15,8 +15,8 @@ export default function Icon() {
         background: "#111111",
         color: "#fafafa",
         fontWeight: 800,
-        fontSize: initials.length > 2 ? 30 : 40,
-        letterSpacing: -3,
+        fontSize: initials.length > 2 ? 33 : 40,
+        letterSpacing: -1,
       }}
     >
       {initials}

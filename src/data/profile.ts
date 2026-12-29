@@ -2,8 +2,8 @@ import type { Profile, Locale } from "@/types/portfolio";
 
 // Isi hanya data yang siap ditampilkan ke publik. Path aset dimulai dari public/.
 export const profile: Profile = {
-  fullName: undefined,
-  initials: undefined,
+  fullName: "Dani Ijlal Fitriansyah",
+  initials: "DIF",
   photo: undefined,
   email: undefined,
   whatsapp: undefined,

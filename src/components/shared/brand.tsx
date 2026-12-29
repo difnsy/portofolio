@@ -4,11 +4,13 @@ export function Letters() {
   if (initials !== "NA")
     return (
       <text
-        x="56"
-        y="53"
-        fontSize={initials.length > 2 ? 53 : 69}
+        x="57"
+        y="56"
+        fontSize={initials.length > 2 ? 65 : 69}
         fontWeight="850"
-        letterSpacing="-4"
+        letterSpacing="1"
+        textLength={initials.length === 3 ? 108 : undefined}
+        lengthAdjust="spacingAndGlyphs"
         textAnchor="middle"
         transform="skewX(-9) translate(6 0)"
       >
