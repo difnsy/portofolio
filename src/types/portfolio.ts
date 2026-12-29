@@ -1,0 +1,70 @@
+export type Locale = "id" | "en";
+export type Localized = Record<Locale, string>;
+export type LocalImage = { src: string; alt: Localized };
+export type Profile = {
+  fullName?: string;
+  initials?: string;
+  photo?: string;
+  email?: string;
+  whatsapp?: string;
+  linkedin?: string;
+  github?: string;
+  cv?: string;
+  location?: Localized;
+  role: Localized;
+  introduction: Localized;
+  biography: Localized;
+  goal: Localized;
+  focus: Localized;
+  interests: Localized[];
+};
+export type Category = "web" | "mobile" | "other";
+export type ProjectStatus = "planned" | "developing" | "completed" | "maintenance" | "archived";
+export type Project = {
+  slug: string;
+  title: string;
+  category: Category;
+  summary: Localized;
+  status?: ProjectStatus;
+  stack: string[];
+  cover?: LocalImage;
+  artwork?: "fleet" | "admission" | "meeting" | "task";
+  gallery: LocalImage[];
+  github?: string;
+  demo?: string;
+  overview?: Localized;
+  problem?: Localized;
+  solution?: Localized;
+  role?: Localized;
+  features?: Localized[];
+  challenges?: Localized;
+  outcome?: Localized;
+};
+export type Experience = {
+  organization: string;
+  position: Localized;
+  period: Localized;
+  location?: Localized;
+  description: Localized;
+  stack?: string[];
+  contributions?: Localized[];
+};
+export type Education = {
+  university: string;
+  program: Localized;
+  period?: Localized;
+  gpa?: string;
+  activities?: Localized[];
+  achievements?: Localized[];
+};
+export type Certificate = {
+  title: Localized;
+  issuer: string;
+  issued?: string; // YYYY-MM-DD
+  credentialId?: string;
+  url?: string;
+  category: Localized;
+  image: LocalImage;
+};
+export type Skill = { name: string; status?: "used" | "learning" };
+export type SkillGroup = { category: Localized; items: Skill[] };
